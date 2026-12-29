@@ -1,0 +1,9 @@
+Column,Data Type,Missing Values,Missing Percentage
+Order_ID,int64,0,0.0
+Customer,str,0,0.0
+Product,str,0,0.0
+Category,str,0,0.0
+Quantity,float64,1,10.0
+Price,float64,1,10.0
+Region,str,1,10.0
+Order_Date,str,0,0.0

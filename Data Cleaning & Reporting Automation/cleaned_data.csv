@@ -1,0 +1,11 @@
+Order_ID,Customer,Product,Category,Quantity,Price,Region,Order_Date
+101,John,Laptop,Electronics,2.0,50000.0,Chennai,2026-01-05
+102,Anu,Mobile,Electronics,1.0,20000.0,Chennai,2026-01-08
+103,Ravi,Chair,Furniture,4.0,2500.0,Madurai,2026-01-10
+104,Meena,Table,Furniture,2.0,5000.0,Coimbatore,2026-01-12
+105,David,Keyboard,Electronics,3.0,1500.0,Chennai,2026-01-15
+106,Anu,Mobile,Electronics,1.0,20000.0,Chennai,2026-01-08
+107,Arun,Monitor,Electronics,2.0,12000.0,Unknown,2026-01-20
+108,Priya,Desk,Furniture,1.0,8000.0,Madurai,2026-01-22
+109,John,Laptop,Electronics,2.0,50000.0,Chennai,2026-01-25
+110,Kiran,Mouse,Electronics,5.0,12000.0,Coimbatore,2026-01-28
